@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap");
+
 /* CSS RESET */
 /* 1. Use a more-intuitive box-sizing model */
 *,
@@ -77,29 +79,75 @@ h6 {
 
 /* MY STYLING */
 
+.noto-serif-p {
+	font-family: "Noto Serif", serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+	font-variation-settings: "wdth" 100;
+}
+
 body {
 	background-color: black;
+	color: rgb(226, 226, 226);
+}
+
+.intro,
+.program-details {
+	height: 100vh;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	height: 100vh;
 	gap: 2rem;
 }
 
+.intro {
+}
+
+.entry {
+	width: 75ch;
+	display: flex;
+	justify-content: space-between;
+}
+
+.entry > .title {
+	text-align: left;
+	max-width: 40ch;
+}
+
+/*
+Source - https://stackoverflow.com/a/35990666
+Posted by Stickers, modified by community. See post 'Timeline' for change history
+Retrieved 2026-04-27, License - CC BY-SA 4.0
+*/
+
+img {
+	animation: MoveUpDown 6s ease-in-out infinite;
+}
+
+@keyframes MoveUpDown {
+	0%,
+	100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-1rem);
+	}
+}
 img {
 	width: 50rem;
-	transition: transform 0.3s ease-out;
 }
 
-img:hover {
-	transform: translateY(-1rem);
-}
-
-p {
-	color: white;
-}
-
-div {
+section {
 	text-align: center;
+}
+
+.italics {
+	font-style: italic;
+}
+
+.program-section {
+	display: grid;
+	gap: 0.5rem;
 }
