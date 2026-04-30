@@ -90,6 +90,7 @@ h6 {
 body {
 	background-color: black;
 	color: rgb(226, 226, 226);
+	margin: 0 2rem;
 }
 
 section.intro,
@@ -99,14 +100,25 @@ section.program-details {
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
+}
+
+section.intro {
 	gap: 2rem;
+}
+
+section.program-details {
+	margin-bottom: 4rem;
+	gap: 4rem;
+}
+
+h1 {
+	padding: 1rem;
 }
 
 .intro {
 }
 
 .entry {
-	width: 75ch;
 	display: flex;
 	justify-content: space-between;
 }
@@ -148,7 +160,13 @@ Posted by Stickers, modified by community. See post 'Timeline' for change histor
 Retrieved 2026-04-27, License - CC BY-SA 4.0
 */
 
-img {
+img.rest {
+	width: 10rem;
+	justify-self: flex-start;
+}
+
+img.ico {
+	width: 50rem;
 	animation: MoveUpDown 16s linear infinite;
 }
 
@@ -167,9 +185,6 @@ img {
 		transform: translate(0, 1rem);
 	}
 }
-img {
-	width: 50rem;
-}
 
 section {
 	text-align: center;
@@ -180,6 +195,21 @@ section {
 }
 
 .program-section {
+	width: min(75ch, 100%);
 	display: grid;
 	gap: 0.5rem;
+}
+
+.tricia {
+	color: hsl(294, 39%, 58%);
+	font-style: italic;
+}
+
+.tamara {
+	color: rgb(245, 222, 170);
+	font-style: italic;
+}
+
+p.entry.gratitude {
+	text-align: justify;
 }
